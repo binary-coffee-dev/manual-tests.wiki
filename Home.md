@@ -7,8 +7,8 @@ TBD
 
 ## Test areas
 
-- [Article (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/Article-%5Ben%5D)
-- User
-- Comment
-- Legal
-- Images
+- [Article (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/1.1-Article-(en))
+- [User (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/1.5-User-(en))
+- [Comment (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/1.2-Comments-(en))
+- [Legal (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/1.4-Legal-(en))
+- [Images (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/1.3-Images-(en))
