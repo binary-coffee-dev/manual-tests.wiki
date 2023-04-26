@@ -1,5 +1,5 @@
 This repository is meant to setting up a list of steps to test the main functionalities on BinaryCoffee site.
-Is divided in areas base on each modules used inteh application.
+Is divided into areas based on each module used in the application.
 
 ## Guia to test
 
