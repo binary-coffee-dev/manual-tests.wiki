@@ -7,7 +7,7 @@ TBD
 
 ## Test areas
 
-- [Article](https://github.com/binary-coffee-dev/manual-tests/wiki/Article-%5Ben%5D)
+- [Article (en)](https://github.com/binary-coffee-dev/manual-tests/wiki/Article-%5Ben%5D)
 - User
 - Comment
 - Legal
