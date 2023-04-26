@@ -9,7 +9,7 @@ Is divided into areas based on each module used in the application.
 - [Legal](https://github.com/binary-coffee-dev/manual-tests/wiki/1.4-Legal-(en))
 - [Images](https://github.com/binary-coffee-dev/manual-tests/wiki/1.3-Images-(en))
 
-## Areas the prueba
+## Áreas the prueba
 
 - Artículos
 - Usuarios
