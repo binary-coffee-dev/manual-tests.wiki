@@ -7,8 +7,8 @@ TBD
 
 ## Test areas
 
-- [Article](./article.md)
-- [User](./user.md)
-- [Comment](./comment.md)
-- [Legal](./legal.md)
-- [Images](./images.md)
+- [Article](https://github.com/binary-coffee-dev/manual-tests/wiki/Article-%5Ben%5D)
+- User
+- Comment
+- Legal
+- Images
